@@ -28,6 +28,9 @@ value:2909
 [AID_VENDOR_QCC]
 value:2914
 
+[AID_VENDOR_PERF_HAL]
+value:2920
+
 [vendor/bin/wcnss_filter]
 mode: 0755
 user: AID_BLUETOOTH
